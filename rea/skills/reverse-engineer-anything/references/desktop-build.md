@@ -12,8 +12,9 @@ unavailable until the person configures them deliberately in a native
 `mcp_servers.rea` entry (see the
 [recovery guide](connection-and-recovery.md#supply-native-engine-locations-explicitly)).
 When a start reports one missing, tell the person what is missing and stop;
-never run `rea setup`. Every build-computer tool is on the skill's
-ask-first list.
+never run `rea setup`. Every build-computer tool that starts, drives, closes,
+checks or exports is on the skill's ask-first list; `mark_build_checkpoint`
+and `record_build_consent` only record.
 
 For the whole build:
 

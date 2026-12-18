@@ -159,10 +159,11 @@ change things, and Hermes does not prompt before them:
   which can execute code, write files or reach the network through Rizin
   plugins.
 - `start_build_computer`, `start_build_capture`, `act_on_build_computer`,
-  `check_build_task`, `measure_build_task` and `close_build_computer` (new in
-  REA 6.8 to 7.2) start Docker build computers that download and install
-  packages, drive an app, send screenshots to a model endpoint or spend model
-  budget. They need `REA_AGENT_ENV_COMMAND`, Docker and model-endpoint
+  `stop_build_capture`, `check_build_task`, `measure_build_task`,
+  `close_build_computer` and `export_build_environment` (new in REA 6.8 to
+  7.2) start Docker build computers that download and install packages, drive
+  or close an app, send screenshots to a model endpoint, spend model budget or
+  copy a bundle (with sign-in state if asked) onto the host. They need `REA_AGENT_ENV_COMMAND`, Docker and model-endpoint
   settings that this plugin does not forward, so they stay unavailable unless
   you configure a native `mcp_servers.rea` entry for them.
 - `export_evidence_bundle`, `close_binary` and `reset_investigation` can

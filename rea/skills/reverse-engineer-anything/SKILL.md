@@ -507,11 +507,14 @@ executes or changes something outside REA's own session:
 - `execute_rizin_command` and `cutter_command` (one arbitrary Rizin command;
   commands and plugins can execute code, write files or reach the network);
 - `start_build_computer`, `start_build_capture`, `act_on_build_computer`,
-  `check_build_task`, `measure_build_task` and `close_build_computer` (start
-  Docker build computers that download and install packages, launch and drive
-  an app, send screenshots to a model endpoint, spend model budget on solver
-  runs, or discard a computer's state). `record_build_consent` records only
-  words the user actually gave you after you asked;
+  `stop_build_capture`, `check_build_task`, `measure_build_task`,
+  `close_build_computer` and `export_build_environment` (start Docker build
+  computers that download and install packages, launch, drive or close an app,
+  send screenshots to a model endpoint, spend model budget on solver runs,
+  discard a computer's state, or copy a bundle onto the host, with sign-in
+  state when `seed_sign_in` is set). `mark_build_checkpoint` only records the
+  capture; `record_build_consent` records only words the user actually gave
+  you after you asked;
 - `export_evidence_bundle`, `close_binary` or `reset_investigation` with an
   output path that already exists (overwrites a file).
 
